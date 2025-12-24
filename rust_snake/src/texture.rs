@@ -7,7 +7,7 @@ pub struct TextureData
 }
 extern crate bmp;
 
-pub fn get_texture(file_data: &[u8]) -> TextureData {
+pub fn get_texture(_file_data: &[u8]) -> TextureData {
     let file = bmp::open("./images/SnakeHeadBorder.bmp"); 
     let pixels = file.unwrap();
     
