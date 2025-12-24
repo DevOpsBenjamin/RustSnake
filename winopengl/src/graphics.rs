@@ -699,7 +699,7 @@ impl Pipeline {
             ..
         } in attributes
         {
-            let mut cache = buffer_cache
+            let cache = buffer_cache
                 .get_mut(*buffer_index)
                 .unwrap_or_else(|| panic!());
 
@@ -717,7 +717,7 @@ impl Pipeline {
             buffer_index,
         } in attributes
         {
-            let mut buffer_data = &mut buffer_cache
+            let buffer_data = &mut buffer_cache
                 .get_mut(*buffer_index)
                 .unwrap_or_else(|| panic!());
             let cname = CString::new(*name).unwrap_or_else(|e| panic!("{}", e));

@@ -1,6 +1,6 @@
 extern "C" {
     fn malloc(s: usize) -> *mut u8;
-    fn calloc(s: usize, n:usize) -> *mut u8;
+    fn _calloc(s: usize, n:usize) -> *mut u8;
     fn free(ptr: *mut u8);
     fn realloc(ptr: *mut u8, s: usize)-> *mut u8;
 }
